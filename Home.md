@@ -1,6 +1,6 @@
-=====================================
-DIRAC Project
-=====================================
+===============================================================
+DIRAC Project, the central project which VMDIRAC belongs to
+===============================================================
 
 The DIRAC (Distributed Infrastructure with Remote Agent Control) project is a complete Grid, Cloud, Host and Volunteer solution for a community of users such as the LHCb Collaboration. DIRAC forms a layer between a particular community and various compute resources to allow optimized, transparent and reliable usage.
 
@@ -62,4 +62,4 @@ The VMDIRAC RFCs are descriptions of proposals for new functionalities which are
 The current RFCs:
 -------------------
 
-RFC #1: `Renewal proxy for the VMs instead of a cert (pub,key) <https://github.com/DIRACGrid/VMDIRAC/wiki/>`_
+RFC #1: `Renewal proxy for the VMs instead of a cert (pub,key) <https://github.com/DIRACGrid/VMDIRAC/wiki/RFC-%231:-Renewal-proxy-for-the-VMs-instead-of-a-cert-%28pub,key%29>`_
