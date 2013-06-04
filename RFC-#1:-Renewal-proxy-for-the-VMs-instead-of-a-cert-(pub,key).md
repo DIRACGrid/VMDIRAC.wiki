@@ -5,6 +5,7 @@ The secure aproach is to put all the control of the renewal in the DIRAC server 
 Ideas ? Comments ?
 
 Mario Comments:
+-----------------
 
   I agree with you hostcert + hostkey on the VM is not the best. And I do not like passing the
   "secret" on the contextualization step. Thinking a bit I found few things I did not get, plus
@@ -32,11 +33,27 @@ Mario Comments:
   Lastly, "ssh contextualization": I must admit I'm not a big fan of it, and as you said, sometimes it
   is simply not an option.
 
-Víctor comment:
+
+Víctor Comments:
+----------------
 
   I see interesting the posibility you've mentioned about  trusted machine scenario without proxy, 
   but a proxy can be banned from VOMS while trusted machine relays all the machinery on DIRAC. 
   Additionally it would be the technical question of how to trust a machine that eventually can have a 
   private IP.
 
-  More ideas ? comments ?
+Ricardo Comments:
+-----------------
+
+You seem to propose to use a proxy and the DIRAC proxy manager service to renew the proxy when needed. If this is not the case, do not read any further.
+
+This is not possible. From a security point of view it is not allowed that a given credential can extend it self. How it is working on the GRID is that WMS servers are "trusted" hosts of the MyProxy and request a new proxy for the given user validated by their owned certificate (the certificate of the WMS server).
+
+For me the running VM is a closed and secure system, thus I see no problem to install a host certificate once the VM has been started (certainly not in the image, but as part of the contextualization).
+
+
+What remains to be decided if we used a pull or a push model. 
+
+The main problem I see with a push model is that it is not guaranteed that one will have inbound connectivity to all VMs, so in principle I would be inclined for pull mechanism in which a valid credential is given to the VM during the contextualization phase and this credential is used then by the machine to get/update a proper credential for the execution of the JobAgents,.... We can certainly limit the operations that the bootstrap credential can do, and even only accept the requests if they present some extra "token" like the unique ID of the VM that has be made know to DIRAC by other means or some other Unique identifier that it is associated to the VM.
+
+If in any case a push model is preferred I would suggest to include in the contextualization procedure a "dummy" credential that allows to declare the VM running and opens a listening service to which a DIRAC component can connect, after the "running" message has been received and validated, to upload the real credential and start the VMMonitoring and JobAgent.
