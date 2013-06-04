@@ -63,3 +63,5 @@ The current RFCs:
 -------------------
 
 RFC #1: `Renewal proxy for the VMs instead of a cert (pub,key) <https://github.com/DIRACGrid/VMDIRAC/wiki/RFC-%231:-Renewal-proxy-for-the-VMs-instead-of-a-cert-%28pub,key%29>`_
+
+RFC #2: `System wide message about DIRAC outage <https://github.com/DIRACGrid/DIRAC/wiki/RFC-%231---System-wide-message-about-DIRAC-outage>`_
