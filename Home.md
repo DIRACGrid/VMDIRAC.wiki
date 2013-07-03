@@ -97,10 +97,6 @@ Alternative manual installation in /usr/local/bin:
 # ruby -v
 ruby 1.9.3p429 (2013-05-15 revision 40747) [x86_64-linux]
 
-/usr/local/bin/ruby
-Show quoted text
-ruby 1.9.3p429 (2013-05-15 revision 40747) [x86_64-linux]
-
 # cd /opt
 # wget wget http://rubyforge.org/frs/download.php/75711/rubygems-1.8.15.tgz
 # tar xzvf rubygems-1.8.15.tgz
