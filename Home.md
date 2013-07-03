@@ -208,7 +208,7 @@ DIRAC image context is provided by amiconfig tools, sending the scripts in nova
 1.1 userdata. End-point context is provided through nova 1.1 metadata, which is specific for each Open-
 Stack IaaS end-point and selected on submission time from the DIRAC Configuration Server.
 
-##### ssh contextualization
+##### 2.2 ssh contextualization
 Instead of a golden image depending on the CernVM platform, VMDIRAC also supports
 a generic golden image, which can be configured using a ssh contextualization, if an in-bound connectivity is available in the VM for ssh and sftp operations. 
 
