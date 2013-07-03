@@ -131,7 +131,7 @@ pip install libcloud
 pip install pynovaclient
 ```
 
-### Step by step
+### VMDIRAC install step by step
 Install the components either from the sysadmin tool or directly from the machine.
 
 #### DB : VirtualMachineDB
