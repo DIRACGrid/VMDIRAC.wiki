@@ -259,3 +259,6 @@ The current RFCs:
 -------------------
 
 [RFC #1](https://github.com/DIRACGrid/VMDIRAC/wiki/RFC-%231:-Renewal-proxy-for-the-VMs-instead-of-a-cert-%28pub,key%29): Renewal proxy for the VMs instead of a cert (pub,key)
+
+[Open Issues](https://github.com/DIRACGrid/VMDIRAC/issues?utf8=%E2%9C%93)
+-------------
