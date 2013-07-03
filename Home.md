@@ -250,6 +250,9 @@ CHANGE: A running Pod contains a DIRAC image, a list of endpoings and the necess
 
 Initial version of VMDIRAC. It includes support for Occi and Amazon clouds.
 ```
+
+[Open Issues](https://github.com/DIRACGrid/VMDIRAC/issues?utf8=%E2%9C%93)
+-------------
     
 RFC:
 ----
@@ -259,6 +262,3 @@ The current RFCs:
 -------------------
 
 [RFC #1](https://github.com/DIRACGrid/VMDIRAC/wiki/RFC-%231:-Renewal-proxy-for-the-VMs-instead-of-a-cert-%28pub,key%29): Renewal proxy for the VMs instead of a cert (pub,key)
-
-[Open Issues](https://github.com/DIRACGrid/VMDIRAC/issues?utf8=%E2%9C%93)
--------------
