@@ -187,30 +187,37 @@ A cloud manager has at least one end-point in some API (f.e. OCCI, EC2 or native
 
 #### An Image can be contexteualized:
 
-##### With specific software and setup for running a DIRAC Virtual Machine, including also the necesary software and tools for the specific scientific application.
+##### Dynamic contextualization
+With specific software and setup for running a DIRAC Virtual Machine, including also the necesary software and tools for the specific scientific application.
 
-##### With specific configuration of a particular end-point to submit, including the network configuration like http proxy, DIRAC Site to be aggregated, etc
+##### Ad-hoc contextualization
+With specific configuration of a particular end-point to submit, including the network configuration like http proxy, DIRAC Site to be aggregated, etc
 
-#### There are three ways of preparing the context to run a DIRAC Virtual Machine
+#### Preparing the images to run a DIRAC Virtual Machine
 
-##### 1 ad-hoc image: ready to run without dynamic contextualization, this image has to be prepared to run in a specific endpoint and a particular DIRAC configuration.
+##### 1 ad-hoc image 
+Ready to run without dynamic contextualization, this image has to be prepared to run in a specific endpoint and a particular DIRAC configuration.
 
-##### 2 golden image and dynamic contextualization: VMDIRAC can manage context images that use a golden image and the necessary information for a particular contextualization method. The use of a golden image allows to simplify the image management, because all the specifics of the endpoint and scientific application environment is in the contextualization part, while the golden image can be distributed to the different IaaS providers without modification, and on the latter contextualization the VM would be deployed
-for a particular scientific application environment. 
+##### 2 golden image and dynamic contextualization
+VMDIRAC can manage context images that use a golden image and the necessary information for a particular contextualization method. The use of a golden image allows to simplify the image management, because all the specifics of the endpoint and scientific application environment is in the contextualization part, while the golden image can be distributed to the different IaaS providers without modification, and on the latter contextualization the VM would be deployed for a particular scientific application environment. 
 
-##### 2.1 HEPiX contextualization: It is the High Energy Physics contextualization approach, using CernVM images and contextualization methods supported by OpenStack and OpenNebula. This CernVM approach can also be used with other scientific applications.
+##### 2.1 HEPiX contextualization 
+It is the High Energy Physics contextualization approach, using CernVM images and contextualization methods supported by OpenStack and OpenNebula. This CernVM approach can also be used with other scientific applications.
 Currently VMDIRAC allows the following HEPiX methods:
 
-###### 2.1.1 HEPiX - OpenNebula: DIRAC image context is included in an ISO context image, which has to be previously upload to the IaaS provider to be mounted by the CernVM init process. The end-point context
+###### 2.1.1 HEPiX - OpenNebula
+DIRAC image context is included in an ISO context image, which has to be previously upload to the IaaS provider to be mounted by the CernVM init process. The end-point context
 is passed to the VM at submission time. VMDIRAC get the parameters from the corresponding end-point
 section and set this environment using the OpenNebula context section, creating an on-the-fly ISO image, then
 CernVM mounts it and loads the end-point context. 
 
-###### 2.1.2 HEPiX - OpenStack: DIRAC image context is provided by amiconfig tools, sending the scripts in nova
+###### 2.1.2 HEPiX - OpenStack
+DIRAC image context is provided by amiconfig tools, sending the scripts in nova
 1.1 userdata. End-point context is provided through nova 1.1 metadata, which is specific for each Open-
 Stack IaaS end-point and selected on submission time from the DIRAC Configuration Server.
 
-##### ssh contextualization: Instead of a golden image depending on the CernVM platform, VMDIRAC also supports
+##### ssh contextualization
+Instead of a golden image depending on the CernVM platform, VMDIRAC also supports
 a generic golden image, which can be configured using a ssh contextualization, if an in-bound connectivity is available in the VM for ssh and sftp operations. 
 
 ------------------------------
