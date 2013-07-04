@@ -228,10 +228,9 @@ due to additional overhead.
 
 In regular basis, CPUPerInstance references, from shorter to longer values, could be defined to:
 
-####### Zero to submit a new VM with no minimal CPU in the jobs of the tasks queue.
-####### A longer value could be the average required CPU of the jobs as a compromise solution between VM
-efficiency and total wall time.
-####### A very large value to maximize the efficiency in terms of VM creation overhead, for the cases where the production total wall time is not a constrain.
+######a) Zero to submit a new VM with no minimal CPU in the jobs of the tasks queue.
+######b) A longer value could be the average required CPU of the jobs as a compromise solution between VM efficiency and total wall time.
+######c) A very large value to maximize the efficiency in terms of VM creation overhead, for the cases where the production total wall time is not a constrain.
 
 ##### VM stoppage policy
 The VM stoppage policy can be setup to elastic or never.
