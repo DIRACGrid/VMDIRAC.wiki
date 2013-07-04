@@ -182,7 +182,7 @@ VMDIRAC concept of an Image, is including a boot image and optionally the contex
 #### End-points:
 A cloud manager has at least one end-point in some API (f.e. OCCI, EC2 or native APIs). An End-point section has all the specific values for the use of a cloud manager end-point.
 
-#### Preparing the application Images to run a DIRAC Virtual Machine
+#### Images setup to run DIRAC Virtual Machines
 
 ##### 1 ad-hoc image 
 Ready to run without dynamic contextualization, this image has to be prepared to run in a specific Endpoint and a particular DIRAC configuration.
