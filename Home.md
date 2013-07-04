@@ -209,6 +209,37 @@ Stack IaaS end-point and selected on submission time from the DIRAC Configuratio
 Instead of a golden image depending on the CernVM platform, VMDIRAC also supports
 a generic golden image, which can be configured using a ssh contextualization, if an in-bound connectivity is available in the VM for ssh and sftp operations. 
 
+#### VM horizontal auto-scaling setup
+VMDIRAC can be configured with different policies for the creation and stoppage of the VMs. 
+Each end-point has associated a VM allocation policy (vmPolicy) and a VM stoppage policy (vmStopPolicy).
+
+##### VM allocation policy
+The VM allocation policy can be elastic or static. 
+
+###### vmPolicy = static
+static VM allocation is used when a IaaS provider defines a constant number of VM slots that can be accessed. 
+###### vmPolicy = elastic
+The elastic allocation is used to create new VMs when there are jobs queued in DIRAC. 
+For this purposed the Running Pod configuration section has the CPUPerInstance option, which
+defines the minimal overall CPU of the DIRAC jobs waiting in the task queued to submit a new VM. 
+The parameter is used for the tuning of the VM delivery elasticity. 
+Therefore, a CPUPerInstance can be set to a longer time to use the available resources in a more efficient manner, saving creation overheads, and to a shorter time to setup an exhaustive use of the available resources aiming to finish the production in a shorter total wall time, but with higher resource costs
+due to additional overhead. 
+
+In regular basis, CPUPerInstance references, from shorter to longer values, could be defined to:
+
+####### Zero to submit a new VM with no minimal CPU in the jobs of the tasks queue.
+####### A longer value could be the average required CPU of the jobs as a compromise solution between VM
+efficiency and total wall time.
+####### A very large value to maximize the efficiency in terms of VM creation overhead, for the cases where the production total wall time is not a constrain.
+
+##### VM stoppage policy
+The VM stoppage policy can be setup to elastic or never.
+Elastic policy stops the VM if there are no more jobs running in the last VM halting margin time, which is an option to be setup. 
+Anyway, VMs can be stopped by the VM operator or by the HEPiX stoppage in the CernVM images
+(responsibility of each IaaS provider). 
+If a running VM is required to be stopped, then the VM orderly stops, declaring the running job stopped in DIRAC (which can be resubmitted), then halting the VM.
+
 ------------------------------
 VMDIRAC Release information:
 ------------------------------
