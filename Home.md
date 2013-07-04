@@ -235,10 +235,15 @@ efficiency and total wall time.
 
 ##### VM stoppage policy
 The VM stoppage policy can be setup to elastic or never.
-Elastic policy stops the VM if there are no more jobs running in the last VM halting margin time, which is an option to be setup. 
 Anyway, VMs can be stopped by the VM operator or by the HEPiX stoppage in the CernVM images
 (responsibility of each IaaS provider). 
 If a running VM is required to be stopped, then the VM orderly stops, declaring the running job stopped in DIRAC (which can be resubmitted), then halting the VM.
+
+###### vmStopPolicy = never
+The VM stoppage is not depending on jobs running, only by external stoppage request (VM operators at VMDIRAC portal, Iaas provider)
+
+###### vmStopPolicy = elastic
+Elastic policy stops the VM if there are no more jobs running in the last VM halting margin time, which is an option to be setup. 
 
 ------------------------------
 VMDIRAC Release information:
