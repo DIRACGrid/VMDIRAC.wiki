@@ -56,7 +56,7 @@ Installing only the client on the VMDIRAC server:
 
 ##### rOCCI 1.1 (OpenNebula) installation
 
-note: VMDIRAC driver is not in integration yet.
+NEW feautre in v0r8 including X509 authentication
 
 ```
 gem install occi 
@@ -249,6 +249,12 @@ VMDIRAC Release information:
 ------------------------------
  
 ```  
+[v0r8]
+NEW: rOCCI 1.1 DIRAC driver.
+     rOCCI authentication by X509 proxies with third-party VOMS (rOCCI do the matching work in a transparent manner)
+     Generic contextualization by SSH (Generic to all Operating System Images and Cloud Managers, software convergence) Currently SSH contextualization available for OpenNebula and OpenStack.
+NEW: VM local dirac.cfg updater agent for pilot/dirac release is updated
+CHANGE: OcciImage and Occi09 migrated to new WMS/Utilities style
 [v0r7]
 NEW: endpoint vmPolicy "static" -> slots driven, indicated by maxEndpointInstances, endpoint CS parameter
      endpoint vmPolicy "elastic" -> jobs driven, one by one
