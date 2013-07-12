@@ -18,7 +18,7 @@ available in computing distributed infrastructures. In particular, it helps the 
 VMDIRAC Extension
 =====================================
 
-VMDIRAC is the DIRAC extension to integrate Federated Clouds in a transparent maner to the user.
+VMDIRAC is the DIRAC extension to integrate Federated Clouds in a transparent manner to the user.
 Onces you have a DIRAC instance, you can install and configure a VMDIRAC extension using the DIRAC Configuration Server
 
 -----------------------------------------
