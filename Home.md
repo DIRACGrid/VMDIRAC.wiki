@@ -19,8 +19,13 @@ VMDIRAC Extension
 =====================================
 
 VMDIRAC is the DIRAC extension to integrate Federated Clouds in a transparent manner to the user.
-Onces you have a DIRAC instance, you can install and configure a VMDIRAC extension using the DIRAC Configuration Server
+You can install both DIRAC core and VMDIRAC extension with:
 
+Onces you have configured a DIRAC Configuration Server (CS) instance, you can configure a VMDIRAC extension supported by DIRAC CS.
+```
+wget --no-check-certificate -O dirac-install 'https://github.com/DIRACGrid/DIRAC/raw/integration/Core/scripts/dirac-install.py'
+su dirac -c'python dirac-install -V "VMDIRAC"'
+```
 -----------------------------------------
 VMDIRAC installation instructions 
 -----------------------------------------
