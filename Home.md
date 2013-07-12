@@ -259,7 +259,7 @@ VMDIRAC Release information:
 NEW: rOCCI 1.1 DIRAC driver.
      rOCCI authentication by X509 proxies with third-party VOMS (rOCCI do the matching work in a transparent manner)
      Generic SSH contextualization DIRAC client to all Operating System Images and Cloud Managers (software convergence).
-Current SSH contextualization has been tested for OpenNebula and OpenStack.
+     In current release, SSH contextualization has been tested for OpenNebula and OpenStack.
 NEW: VM local dirac.cfg updater agent for pilot/dirac release is updated
 CHANGE: OcciImage and Occi09 migrated to new WMS/Utilities style
 
