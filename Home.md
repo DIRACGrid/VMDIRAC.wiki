@@ -25,7 +25,7 @@ wget --no-check-certificate -O dirac-install 'https://github.com/DIRACGrid/DIRAC
 su dirac -c'python dirac-install -V "VMDIRAC"'
 ```
 See [DIRAC server installation](http://diracgrid.org/files/docs/AdministratorGuide/InstallingDIRACService/index.html) detailed procedure.
-Onces you have configured a DIRAC Configuration Server (CS) instance, you can configure a VMDIRAC extension supported by DIRAC CS.
+Onces you have configured a DIRAC Configuration Server (CS) instance, you can configure a VMDIRAC extension which used DIRAC CS.
 
 -----------------------------------------
 VMDIRAC installation instructions 
