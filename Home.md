@@ -134,6 +134,18 @@ pip install libcloud
 pip install pynovaclient
 ```
 
+NEW feautre v0r9 (development) including X509 authentication and generic ssh contextualization, currently need trunk libcloud, if you have a previous libcloud folder move it to libcloud.bak 
+Nova 1.1 (OpenStack) libcloud with X509:
+```
+cd /opt
+wget https://github.com/alvarolopez/libcloud/archive/trunk.zip
+unzip trunk
+cd libcloud-trunk
+python setup.py clean
+python setup.py build
+python setup.py install
+```
+
 ### VMDIRAC install step by step
 Install the components either from the sysadmin tool or directly from the machine.
 
