@@ -134,7 +134,8 @@ pip install libcloud
 pip install pynovaclient
 ```
 
-NEW feautre v0r9 (development) including X509 authentication and generic ssh contextualization, currently need trunk libcloud, if you have a previous libcloud folder move it to libcloud.bak 
+NEW feautre v0r9 (development) including X509 authentication and generic ssh contextualization, currently need trunk libcloud, if you have a previous libcloud folder move it to libcloud.bak and install from trunk:
+
 Nova 1.1 (OpenStack) libcloud with X509:
 ```
 cd /opt
