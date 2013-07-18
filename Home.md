@@ -147,6 +147,13 @@ python setup.py build
 python setup.py install
 ```
 
+#### ssh contextualization dependencies
+
+Paramiko:
+```
+pip install paramiko
+```
+
 ### VMDIRAC install step by step
 Install the components either from the sysadmin tool or directly from the machine.
 
