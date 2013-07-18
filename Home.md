@@ -175,7 +175,7 @@ be careful with the port, if it is taken by other service you may want to update
 #### Agent : VirtualMachineScheduler
 
 ```
-install service WorkloadManagement/VirtualMachineScheduler
+install agent WorkloadManagement/VirtualMachineScheduler
 ```
 
 this agent is the one taking care of booting the virtual machine acording to needs
@@ -183,7 +183,7 @@ this agent is the one taking care of booting the virtual machine acording to nee
 #### Agent : VirtualMachineContextualization
 
 ```
-install service WorkloadManagement/VirtualMachineContextualization
+install agent WorkloadManagement/VirtualMachineContextualization
 ```
 
 optional agent when using ssh contextualization method
