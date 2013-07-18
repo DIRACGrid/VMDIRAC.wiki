@@ -130,8 +130,8 @@ finally:
 
 Nova 1.1 (OpenStack) python libraries:
 ```
-pip install libcloud
-pip install pynovaclient
+pip install apache-libcloud
+pip install python-novaclient
 ```
 
 NEW feautre v0r9 (development) including X509 authentication, currently need trunk libcloud, if you have a previous libcloud folder move it to libcloud.bak and install from trunk:
