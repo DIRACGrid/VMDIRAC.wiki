@@ -147,6 +147,10 @@ python setup.py build
 python setup.py install
 ```
 
+#### OpenStack VOMS auth pluggin for novaclient (Floating IP)
+
+https://github.com/IFCA/voms-auth-system-openstack
+
 #### ssh contextualization dependencies
 
 Paramiko:
