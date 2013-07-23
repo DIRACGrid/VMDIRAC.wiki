@@ -86,44 +86,13 @@ libselinux-ruby-1.33.4-5.7.el5.x86_64
 ruby-devel-1.8.5-29.el5_9.x86_64
 ```
 
-Alternative manual installation in /usr/local/bin:
+occi needs ruby-1.9.3, so alternative to standard SL5 can be setup using [Ruby enVironment Manager](https://github.com/wayneeseguin/rvm), additional info at [rvm homepages](https://rvm.io/)
+
+Onces rvm is installed, then go to the dirac bashrc and add:
 ```
-# cd /opt
-# wget ftp://ftp.ruby-lang.org/pub/ruby/1.9/ruby-1.9.3-p429.tar.gz
-# tar xzvf ruby-1.9.3-p429.tar.gz
-# cd ruby-1.9.3-p429
-# ./configure --enable-pthread
-# make
-# make install
-
-# mv /usr/bin/ruby /usr/bin/ruby.1.8.5.backup
-# cp /usr/local/bin/ruby /usr/bin/ruby
-
-# which ruby
-/usr/local/bin/ruby
-# ruby -v
-ruby 1.9.3p429 (2013-05-15 revision 40747) [x86_64-linux]
-
-# cd /opt
-# wget wget http://rubyforge.org/frs/download.php/75711/rubygems-1.8.15.tgz
-# tar xzvf rubygems-1.8.15.tgz
-# cd rubygems-1.8.15
-# ruby setup.rb
-
-# mv /usr/bin/gem /usr/bin/gem.1.3.1.backup
-# cp /usr/local/bin/gem /usr/bin/.
-
-# gem -v
-1.8.15
-
-furthermore, from this 1.8.15 one can update:
-
-# gem update --system
-
-and rubygems goes to rubygems-update 2.0.3 
-
-finally:
-# gem install occi
+# RVM
+source ~/.rvm/scripts/rvm
+rvm use 1.9.3
 ```
 
 #### OpenStack
