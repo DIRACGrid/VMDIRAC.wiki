@@ -86,7 +86,7 @@ libselinux-ruby-1.33.4-5.7.el5.x86_64
 ruby-devel-1.8.5-29.el5_9.x86_64
 ```
 
-occi needs ruby-1.9.3, so alternative to standard SL5 can be setup using [Ruby enVironment Manager](https://github.com/wayneeseguin/rvm), additional info at [rvm homepages](https://rvm.io/)
+occi needs ruby-1.9.3, in SL5 one can install and use [Ruby enVironment Manager](https://github.com/wayneeseguin/rvm) to setup a configurable Ruby environment, additional info at [rvm homepage](https://rvm.io/)
 
 Onces rvm is installed, then go to the dirac bashrc and add:
 ```
