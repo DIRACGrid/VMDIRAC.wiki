@@ -1,5 +1,5 @@
 ===============================================================
-DIRAC Project, the central project which VMDIRAC belongs to
+VMDIRAC is an extension of DIRAC
 ===============================================================
 
 The DIRAC (Distributed Infrastructure with Remote Agent Control) project is a complete Grid, Cloud, Host and Volunteer solution for a community of users such as the LHCb Collaboration, Belle Collaboration or NGI multi-VO portals (FranceGrilles, Ibergrid). DIRAC forms a layer between a particular community and various compute resources to allow optimized, transparent and reliable usage.
