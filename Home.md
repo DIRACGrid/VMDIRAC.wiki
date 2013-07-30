@@ -241,8 +241,7 @@ In regular basis, CPUPerInstance references, from shorter to longer values, coul
 
 ##### VM stoppage policy
 The VM stoppage policy can be setup to elastic or never.
-Anyway, VMs can be stopped by the VM operator or by the HEPiX stoppage in the CernVM images
-(responsibility of each IaaS provider). 
+Anyway, VMs can be stopped by the VM operator or by the HEPiX stoppage using CernVM images in responsibility of each IaaS provider. 
 If a running VM is required to be stopped, then the VM orderly stops, then halting the VM.
 
 ###### vmStopPolicy = never
