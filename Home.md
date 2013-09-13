@@ -63,9 +63,11 @@ Installing only the client on the VMDIRAC server:
 ##### rOCCI 1.1 (OpenNebula) installation
 
 NEW feautre in v0r8 including X509 authentication and generic ssh contextualization
+supported rOCCI client is >4.1.0
 
 ```
-gem install occi 
+gem install rake
+gem install occi-cli 
 ```
 
 SL5 platform notes: Package incompatibility, manually installation instructions
