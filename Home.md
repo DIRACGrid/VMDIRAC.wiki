@@ -104,7 +104,6 @@ rvm use 1.9.3
 Nova 1.1 (OpenStack) python libraries:
 ```
 pip install apache-libcloud
-pip install python-novaclient
 ```
 
 ##### OpenStack with X509 VOMS auth
@@ -114,19 +113,12 @@ NEW feautre v0r9 (development), currently need trunk libcloud, if you have a pre
 ###### Nova 1.1 (OpenStack) libcloud with X509:
 ```
 cd /opt
-wget https://github.com/alvarolopez/libcloud/archive/trunk.zip
-unzip trunk
-cd libcloud-trunk
+git clone https://github.com/alvarolopez/libcloud.git
+cd libcloud
 python setup.py clean
 python setup.py build
 python setup.py install
 ```
-
-###### OpenStack VOMS auth pluggin for novaclient (Floating IP)
-
-Novaclient is used for IaaS using floating ip asigment.
-
-https://github.com/IFCA/voms-auth-system-openstack
 
 #### ssh contextualization dependencies
 
