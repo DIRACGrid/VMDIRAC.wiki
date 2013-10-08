@@ -46,24 +46,24 @@ We also have more complex workflows, ussualy for e-science community requirement
 
 #### I am a user registered at VO fedcloud.egi.eu, could you give me a recipe for the impatients, please ? I have no time to read tutorials or docu, and I am a _pro-master_ of the _empirical self-learning_ ....
 
-Here it is, babylon man/woman _but believes that good work takes time_
+Here it is, babylon man/woman but believes that _good work takes time_
 
-"
 1.Delegation of user proxy to the portal in order for it to act on your behalf
-a) Using DIRAC portal:
+1.1. Using DIRAC portal:
 Click in certificate login (bottom right)
 Menu Tools / Proxy Upload
-b) Using DIRAC client: follow the instructions of Ibergrid docu web to install a DIRAC client on you machine, then:
+1.2. Using DIRAC client: follow the instructions of Ibergrid docu web to install a DIRAC client on you machine, then:
 dirac-proxy-init -g fedcloud_user
-2.Submitting jobs to the DIRAC broker
+2. Submitting jobs to the DIRAC broker
 Select fedcloud_user (bottom right)
 Menu Tools / Job Launchpad
-3.Monitoring your jobs
+3. Monitoring your jobs
 Menu Jobs / Job Monitoring
-4.Monitoring VM management
-Menu Virtual Machines / Overview → Statistical plots
-Menu Virtual Machines / Browse Instances → VM list and context box with specific VMs history log and VM monitoring plots
-"
+4. Monitoring VM management
+4.1. Menu Virtual Machines / Overview → Statistical plots
+4.2. Menu Virtual Machines / Browse Instances → VM list and context box with specific VMs history log and VM monitoring plots
+
+... and take care.
 
 ------------------------
 IaaS providers FAQs
