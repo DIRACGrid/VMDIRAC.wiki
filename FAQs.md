@@ -2,26 +2,36 @@
 Users FAQs
 ------------------------
 
-#### In order to install my software stack, I have to do wget first, and then run a python script that install it on the machine, and finally launch the command to run my simulations. Is this possible?
+#### In order to install my software stack, I have to do wget first, and then run a python script that install it on the machine, and finally launch the command to run my simulations. Is this possible with VMDIRAC Cloud scheme?
 
-The interactions with the VM in the Cloud are automatic, no user loggin, no manual handling, DIRAC do for you.
+The interactions with the VM in Cloud Computing are automatic, no user loggin, no manual handling, DIRAC do the magic for you.
 
-As a first approach you can create an _ad-hoc_ image with your software stack, and later, when this image is running in a VM we can contextualize with DIRAC stuff using ssh.
+As a first approach you can create an _ad-hoc_ image with your software stack, and later, when this image is running in a VM we contextualize with DIRAC stuff using ssh.
 
-If this is test is successfull, we can automatize the software stack contextualization, which for image maintenance resons is better. For this purpose we could use a cvmfs repository or automatic installation by HEPiX / ssh context.
+If this is test is successfull, we can automatize the software stack contextualization, which for image maintenance resons is better. For this purpose we could use a cvmfs repository or an automatic installation by HEPiX or ssh contextualization.
 
-Here it is a possible recipe to prepare an _ad-hoc_ image with your software stack.
+Here it is a **possible recipe to prepare an _ad-hoc_ image** with your software stack.
 
 1) Install VirtualBox in your computer.
+
 2) Download your favorite Linux install image
+
 3) Run VirtualBox
-4) "new" VM: Name something like "Linux-_mysw_-vm", OS: Linux, Version (Your like, f.e. Ubuntu), mem (depending on your _mysw_ memory footprint), new virtual disk (.hdd format), virtual disk size as needed to run your _mysw_ and temporaly store outputs in the VM
+
+4) "new" VM: Name something like "Linux-_mysw_-vm", OS: Linux, Version (Your like, f.e. Ubuntu), mem (depending on your _mysw_ memory footprint), new virtual disk (check .hdd format), virtual disk size as needed to run your _mysw_ and temporaly store outputs in the VM
+
 5) Start your Linux-_mysw_-vm, the first start you are requested to select the .iso with your favorite linux install, to be installed in the VM
+
 6) Follow your favorite linux installation instructions, (lan, key, install full virtual disk, login, password...)
+
 7) Finish installation in the VM and restart VM 
+
 8) Login the VM with your user/pass (better using the session xterm at bottom right of ubuntu login, so you directly go to a terminal)
+
 9) Install your dependencies and of your _mysw_ and test everything works as expected
+
 10) Delete output files of the test and rename xdm deamon to avoid Desktop Manager to be running (which in Cloud Computing has no sense and it is highly memory consumtion)
+
 11) Your _ad-hoc_ image is ready to be upload to the cloud manager, you will find it in ~/VirtualBox VMs/Linux-_mysw_-vm/Linux-_mysw_-vm.hdd image. 
 
 This image will have a pubkey injection to allows ssh cloud contextualization.
@@ -29,4 +39,24 @@ This image will have a pubkey injection to allows ssh cloud contextualization.
 Then you will use DIRAC portal to send JDLs and a executable or script.sh containing parameters and whatever run you want. DIRAC will created new Linux-_mysw_-vm as needed, boot them, contextualize by ssh to be used in Cloud with DIRAC, then mathching with your DIRAC jobs.
  
 When finish some job, you can dowload the outputsanbox of your run
+
+#### What is the DIRAC .JDL and executable or script.sh
+
+It is the way DIRAC allows you to define jobs to be run on distributed resources, you can have a look for an example of [ .JDL for a job with output sandbox](http://diracgrid.org/files/docs/UserGuide/Tutorials/JDLsAndJobManagementBasic/index.html#jobs-with-input-sandbox-and-output-sandbox)
+
+#### How can I submitte large scale running.
+
+The simplest option is to do a single definition of a parametric job with many runs as parameters. Have a look to [specify a sequence of parameters to serialize of simple job.](http://diracgrid.org/files/docs/UserGuide/Tutorials/JobManagementAdvanced/index.html)
+
+We also have more complex workflows, ussualy for e-science community requirements, send us a mail with your particular specifications.
+
+------------------------
+IaaS providers FAQs
+------------------------
+
+####  I'm lately working on connecting our grid and cloud into DIRAC portal. The first thing we have to figure out is that how much DIRAC system associates with grid BDII service.
+
+There is only a very "light" link between DIRAC configuration and the BDII. All DIRAC components take the necessary information for their execution from the DIRAC Configuration. There exists a tool, "Configuration/CE3CSAgent", that can be used to automate information update about the configured Grid CEs from the BDII, the tool can be configured to inform about new CE's supporting your VO, but the DIRAC admin has to take an action to assign this CE to an existing Site or to create a new Site (whatever is more appropriated on each particular case).
+
+There are some efforts to have some cloud BDII, but we are not relying on that at the moment. In order to make VMDIRAC (the DIRAC extension working with clouds) aware of the available endpoint, the access mechanism, or the images that are supported on each case, a configuration section in the /Resources folder is used and has to be populated by the Admin.
 
