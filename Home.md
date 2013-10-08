@@ -14,7 +14,7 @@ The DIRAC Workload Management system realizes the task scheduling paradigm with 
 This task scheduling method solves many problems of using unstable distributed computing resources which are 
 available in computing distributed infrastructures. In particular, it helps the management of the user activities in large Virtual Organizations such as LHC experiments. In more details the DIRAC WMS with Pilot Jobs is described in this [DIRAC pilots model](https://twiki.cern.ch/twiki/pub/LHCb/DiracProjectPage/DIRAC_Pilots_Note.pdf)
 
-[VMDIRAC FAQs](https://github.com/DIRACGrid/VMDIRAC/FAQs)
+You can have a look to new adopters (providers and user) questions at [VMDIRAC FAQs](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs)
 
 =====================================
 VMDIRAC Extension
