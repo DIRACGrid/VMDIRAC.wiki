@@ -25,7 +25,7 @@ Here it is a **possible recipe to prepare an _ad-hoc_ image** with your software
 6. Finish installation in the VM and restart VM 
 7. Login the VM with your user/pass (better using the session xterm at bottom right of ubuntu login, so you directly go to a terminal)
 8. Install your dependencies and of your _mysw_ and test everything works as expected
-9. Delete output files of the test and rename xdm deamon to avoid Desktop Manager to be running (which in Cloud Computing has no sense and it is highly memory consumtion)
+9. Delete output files of the test and rename xdm deamon (for example /etc/init.d/kdm or gnome...) to avoid Desktop Manager to be running (which in Cloud Computing has no sense and it is highly memory consumtion)
 10. Your _ad-hoc_ image is ready to be upload to the cloud manager, you will find it in ~/VirtualBox VMs/Linux-_mysw_-vm/Linux-_mysw_-vm.hdd image. 
  
 This image will have a pubkey injection to allows ssh cloud contextualization.
