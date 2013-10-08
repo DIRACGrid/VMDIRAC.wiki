@@ -1,8 +1,8 @@
-=======================
+------------------------
 Users FAQs
-=======================
+------------------------
 
-### In order to install my software stack, I have to do wget first (to download on your cloud machine), and than run a python script that install it on the machine, and finally launch the command to run my simulations. Is this possible?
+#### In order to install my software stack, I have to do wget first, and then run a python script that install it on the machine, and finally launch the command to run my simulations. Is this possible?
 
 The interactions with the VM in the Cloud are automatic, no user loggin, no manual handling, DIRAC do for you.
 
