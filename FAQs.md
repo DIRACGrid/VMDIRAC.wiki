@@ -44,9 +44,15 @@ The simplest option is to do a single definition of a parametric job with many r
 
 We also have more complex workflows, ussualy for e-science community requirements, send us a mail with your particular specifications.
 
+#### I am a single user and I have strong oportunistic vocation, I would like to use cloud resources of others... is anybody out there ?
+
+Yes... you could have a chance, ask your NGI or [how to get access to EGI Fedcloud](https://wiki.egi.eu/wiki/Fedcloud-tf:Users) 
+
 #### I am a user registered at VO fedcloud.egi.eu, could you give me a recipe for the impatients, please ? I have no time to read tutorials or docu, and I am a _pro-master_ of the _empirical self-learning_ ....
 
 Here it is, babylon man/woman but believes that _good work takes time_
+
+You can use the [DIRAC portal for Ibergrid](https://dirac.ub.edu:8443/DIRAC), which it is prepared to accept fecloud.egi.eu using [EGI Fedcloud](https://wiki.egi.eu/wiki/Fedcloud-tf:Testbed#Endpoints) IaaS resources
 
 1. Delegation of user proxy to the portal in order for it to act on your behalf
 1.1. Using DIRAC portal: Click in certificate login (bottom right). Menu Tools / Proxy Upload          
@@ -57,7 +63,7 @@ Here it is, babylon man/woman but believes that _good work takes time_
 4.1. Menu Virtual Machines / Overview → Statistical plots           
 4.2. Menu Virtual Machines / Browse Instances → VM list and context box with specific VMs history log and VM monitoring plots
 
-... and take care.
+... and take care, If you are stalled you could go to [docu of DIRAC portal for Ibergrid](http://icc.ub.edu/others/DIRAC4IBERGRID/gr_DIRAC.php)
 
 ------------------------
 IaaS providers FAQs
