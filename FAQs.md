@@ -1,5 +1,5 @@
-[Users FAQs]
-[IaaS providers FAQs](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#im-lately-working-on-connecting-our-grid-and-cloud-into-dirac-portal-the-first-thing-we-have-to-figure-out-is-that-how-much-dirac-system-associates-with-grid-bdii-service-)
+go to [Users FAQs](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#users-faqs)
+go to [IaaS providers FAQs](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#im-lately-working-on-connecting-our-grid-and-cloud-into-dirac-portal-the-first-thing-we-have-to-figure-out-is-that-how-much-dirac-system-associates-with-grid-bdii-service-)
 ------------------------
 Users FAQs
 ------------------------
