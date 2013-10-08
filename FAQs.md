@@ -16,7 +16,7 @@ If this is test is successfull, we can automatize the software stack contextuali
 
 Here it is a **possible recipe to prepare an _ad-hoc_ image** with your software stack.
 
-"
+> 
 1) Install VirtualBox in your computer.
 2) Download your favorite Linux install image
 3) Run VirtualBox
@@ -28,7 +28,7 @@ Here it is a **possible recipe to prepare an _ad-hoc_ image** with your software
 9) Install your dependencies and of your _mysw_ and test everything works as expected
 10) Delete output files of the test and rename xdm deamon to avoid Desktop Manager to be running (which in Cloud Computing has no sense and it is highly memory consumtion)
 11) Your _ad-hoc_ image is ready to be upload to the cloud manager, you will find it in ~/VirtualBox VMs/Linux-_mysw_-vm/Linux-_mysw_-vm.hdd image. 
-"
+> 
 
 This image will have a pubkey injection to allows ssh cloud contextualization.
 
