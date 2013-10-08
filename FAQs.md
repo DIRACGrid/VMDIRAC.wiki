@@ -44,7 +44,7 @@ When finish some job, you can dowload the outputsanbox of your run
 
 It is the way DIRAC allows you to define jobs to be run on distributed resources, you can have a look for an example of [ .JDL for a job with output sandbox](http://diracgrid.org/files/docs/UserGuide/Tutorials/JDLsAndJobManagementBasic/index.html#jobs-with-input-sandbox-and-output-sandbox)
 
-#### How can I submitte large scale running ?
+#### How can I submitte large scale runs ?
 
 The simplest option is to do a single definition of a parametric job with many runs as parameters. Have a look to [specify a sequence of parameters to serialize of simple job.](http://diracgrid.org/files/docs/UserGuide/Tutorials/JobManagementAdvanced/index.html)
 
