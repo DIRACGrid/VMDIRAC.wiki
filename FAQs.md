@@ -16,27 +16,19 @@ If this is test is successfull, we can automatize the software stack contextuali
 
 Here it is a **possible recipe to prepare an _ad-hoc_ image** with your software stack.
 
+"
 1) Install VirtualBox in your computer.
-
 2) Download your favorite Linux install image
-
 3) Run VirtualBox
-
 4) "new" VM: Name something like "Linux-_mysw_-vm", OS: Linux, Version (Your like, f.e. Ubuntu), mem (depending on your _mysw_ memory footprint), new virtual disk (check .hdd format), virtual disk size as needed to run your _mysw_ and temporaly store outputs in the VM
-
 5) Start your Linux-_mysw_-vm, the first start you are requested to select the .iso with your favorite linux install, to be installed in the VM
-
 6) Follow your favorite linux installation instructions, (lan, key, install full virtual disk, login, password...)
-
 7) Finish installation in the VM and restart VM 
-
 8) Login the VM with your user/pass (better using the session xterm at bottom right of ubuntu login, so you directly go to a terminal)
-
 9) Install your dependencies and of your _mysw_ and test everything works as expected
-
 10) Delete output files of the test and rename xdm deamon to avoid Desktop Manager to be running (which in Cloud Computing has no sense and it is highly memory consumtion)
-
 11) Your _ad-hoc_ image is ready to be upload to the cloud manager, you will find it in ~/VirtualBox VMs/Linux-_mysw_-vm/Linux-_mysw_-vm.hdd image. 
+"
 
 This image will have a pubkey injection to allows ssh cloud contextualization.
 
@@ -53,6 +45,27 @@ It is the way DIRAC allows you to define jobs to be run on distributed resources
 The simplest option is to do a single definition of a parametric job with many runs as parameters. Have a look to [specify a sequence of parameters to serialize of simple job.](http://diracgrid.org/files/docs/UserGuide/Tutorials/JobManagementAdvanced/index.html)
 
 We also have more complex workflows, ussualy for e-science community requirements, send us a mail with your particular specifications.
+
+#### I am a user registered at VO fedcloud.egi.eu, could you give me a recipe for the impatients, please ? I have no time to read tutorials or docu, and I am a _pro-master_ of the _empirical self-learning_ ....
+
+Here it is, babylon man/woman _but believes that good work takes time_
+
+"
+1.Delegation of user proxy to the portal in order for it to act on your behalf
+a) Using DIRAC portal:
+Click in certificate login (bottom right)
+Menu Tools / Proxy Upload
+b) Using DIRAC client: follow the instructions of Ibergrid docu web to install a DIRAC client on you machine, then:
+dirac-proxy-init -g fedcloud_user
+2.Submitting jobs to the DIRAC broker
+Select fedcloud_user (bottom right)
+Menu Tools / Job Launchpad
+3.Monitoring your jobs
+Menu Jobs / Job Monitoring
+4.Monitoring VM management
+Menu Virtual Machines / Overview → Statistical plots
+Menu Virtual Machines / Browse Instances → VM list and context box with specific VMs history log and VM monitoring plots
+"
 
 ------------------------
 IaaS providers FAQs
