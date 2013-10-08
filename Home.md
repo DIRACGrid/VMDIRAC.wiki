@@ -188,7 +188,7 @@ A cloud manager has at least one end-point in some API (f.e. OCCI, EC2 or native
 #### Images setup to run DIRAC Virtual Machines
 
 ##### 1 ad-hoc image 
-Ready to run without dynamic contextualization, this image has to be prepared to run in a specific Endpoint and a particular DIRAC configuration.
+Ready to run without dynamic contextualization, this image has to be prepared to run in a specific Endpoint and a particular DIRAC configuration. More of [ad-hoc in FAQs.](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#in-order-to-install-my-software-stack-i-have-to-do-wget-first-and-then-run-a-python-script-that-install-it-on-the-machine-and-finally-launch-the-command-to-run-my-simulations-is-this-possible-with-vmdirac-cloud-scheme)
 
 ##### 2 golden image and dynamic contextualization
 Image and Endpoint context is automatically configured by VMDIRAC. Therefore, a single "golden" image can be distributed to all the Endpoints.
