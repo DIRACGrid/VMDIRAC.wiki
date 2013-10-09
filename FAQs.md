@@ -54,13 +54,13 @@ Here it is, babylon man/woman but believes that _good work takes time_
 
 You can use the [DIRAC portal for Ibergrid](https://dirac.ub.edu:8443/DIRAC), which it is prepared to accept fecloud.egi.eu using [EGI Fedcloud](https://wiki.egi.eu/wiki/Fedcloud-tf:Testbed#Endpoints) IaaS resources
 
-1. Delegation of user proxy to the portal in order for it to act on your behalf
+1. Delegation of user proxy to the portal in order for it to act on your behalf                
 1.1. Using DIRAC portal: Click in certificate login (bottom right). Menu Tools / Proxy Upload          
 1.2. Using DIRAC client: follow the instructions of Ibergrid docu web to install a DIRAC client on you machine, then: dirac-proxy-init -g fedcloud_user
 2. Submitting jobs to the DIRAC broker: Select fedcloud_user (bottom right). Menu Tools / Job Launchpad
 3. Monitoring your jobs: Menu Jobs / Job Monitoring
-4. Monitoring VM management
-4.1. Menu Virtual Machines / Overview → Statistical plots           
+4. Monitoring VM management                            
+4.1. Menu Virtual Machines / Overview → Statistical plots                              
 4.2. Menu Virtual Machines / Browse Instances → VM list and context box with specific VMs history log and VM monitoring plots
 
 ... and take care, If you are stalled you could go to [docu of DIRAC portal for Ibergrid](http://icc.ub.edu/others/DIRAC4IBERGRID/gr_DIRAC.php)
