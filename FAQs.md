@@ -10,7 +10,7 @@ Users FAQs
 
 The interactions with the VM in Cloud Computing are automatic, no user loggin, no manual handling, DIRAC do the magic for you.
 
-As a first approach you can create an _ad-hoc_ image with your software stack, and later, when this image is running in a VM we contextualize with DIRAC stuff using ssh.
+As a first approach you can create an _ad-hoc_ image with your software stack, and later, when this image is running in a VM we contextualize with DIRAC's stuff using ssh.
 
 If this is test is successfull, we can automatize the software stack contextualization, which for image maintenance resons is better. For this purpose we could use a cvmfs repository or an automatic installation by HEPiX or ssh contextualization.
 
@@ -24,7 +24,7 @@ Here it is a **possible recipe to prepare an _ad-hoc_ image** with your software
 5. Follow your favorite linux installation instructions, (lan, key, install full virtual disk, login, password...)
 6. Finish installation in the VM and restart VM 
 7. Login the VM with your user/pass (better using the session xterm at bottom right of ubuntu login, so you directly go to a terminal)
-8. Install your dependencies and of your _mysw_ and test everything works as expected
+8. Install dependencies of your _mysw_ and test everything works as expected
 9. Delete output files of the test and rename xdm deamon (for example /etc/init.d/kdm or gnome...) to avoid Desktop Manager to be running (which in Cloud Computing has no sense and it is highly memory consumer)
 10. Your _ad-hoc_ image is ready to be upload to the cloud manager, you will find it in ~/VirtualBox VMs/Linux-_mysw_-vm/Linux-_mysw_-vm.hdd image. 
  
