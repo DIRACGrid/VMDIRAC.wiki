@@ -40,9 +40,9 @@ It is the way DIRAC allows you to define jobs to be run in distributed resources
 
 #### How can I submitte large scale runs ?
 
-The simplest option is to do a single definition of a parametric job with many runs as parameters. Have a look to [specify a sequence of parameters to serialize of simple job.](http://diracgrid.org/files/docs/UserGuide/Tutorials/JobManagementAdvanced/index.html)
+The simplest option is to do a single definition of a parametric job with many runs as parameters. Have a look to [specify a sequence of parameters to serialize a simple job.](http://diracgrid.org/files/docs/UserGuide/Tutorials/JobManagementAdvanced/index.html)
 
-We also have more complex workflows, ussualy for e-science community requirements, send us a mail with your particular specifications.
+DIRAC has more complex workflows, ussualy for e-science community requirements, send us a mail with your particular specifications.
 
 #### I am a single user and I have strong oportunistic vocation, I would like to use cloud resources of others... is anybody out there ?
 
