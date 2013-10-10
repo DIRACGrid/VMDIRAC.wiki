@@ -1,6 +1,11 @@
 go to [Users FAQs](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#users-faqs)
-
+ [In order to install my software stack, I have to do wget first, and then run a python script that install it on the machine, and finally launch the command to run my simulations. Is this possible with VMDIRAC Cloud scheme?](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#in-order-to-install-my-software-stack-i-have-to-do-wget-first-and-then-run-a-python-script-that-install-it-on-the-machine-and-finally-launch-the-command-to-run-my-simulations-is-this-possible-with-vmdirac-cloud-scheme)
+ [What is the DIRAC .JDL and executable or script.sh ?]()
+ [How can I submitte large scale runs ?](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#how-can-i-submitte-large-scale-runs-)
+ [I am a single user and I have strong oportunistic vocation, I would like to use cloud resources of others... is anybody out there ?](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#i-am-a-single-user-and-i-have-strong-oportunistic-vocation-i-would-like-to-use-cloud-resources-of-others-is-anybody-out-there-)
+ [I am a user registered at VO fedcloud.egi.eu, could you give me a recipe for the impatients, please ?](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#i-am-a-user-registered-at-vo-fedcloudegieu-could-you-give-me-a-recipe-for-the-impatients-please--i-have-no-time-to-read-tutorials-or-docu-and-i-am-a-pro-master-of-the-empirical-self-learning-)
 go to [IaaS providers FAQs](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#im-lately-working-on-connecting-our-grid-and-cloud-into-dirac-portal-the-first-thing-we-have-to-figure-out-is-that-how-much-dirac-system-associates-with-grid-bdii-service-)
+ [I'm lately working on connecting our grid and cloud into DIRAC portal. The first thing we have to figure out is that, how much DIRAC system associates with grid BDII service ?](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#im-lately-working-on-connecting-our-grid-and-cloud-into-dirac-portal-the-first-thing-we-have-to-figure-out-is-that-how-much-dirac-system-associates-with-grid-bdii-service-)
 
 ------------------------
 Users FAQs
@@ -48,9 +53,9 @@ DIRAC has more complex workflows, ussualy for e-science community requirements, 
 
 Yes... you could have a chance, ask your NGI or [how to get access to EGI Fedcloud](https://wiki.egi.eu/wiki/Fedcloud-tf:Users) 
 
-#### I am a user registered at VO fedcloud.egi.eu, could you give me a recipe for the impatients, please ? I have no time to read tutorials or docu, and I am a _pro-master_ of the _empirical self-learning_ ....
+#### I am a user registered at VO fedcloud.egi.eu, could you give me a recipe for the impatients, please ?
 
-Here it is, babylon man/woman but believes that _good work takes time_
+Here it is, but believes that _good work takes time_
 
 You can use the [DIRAC portal for Ibergrid](https://dirac.ub.edu:8443/DIRAC), which it is prepared to accept fecloud.egi.eu using [EGI Fedcloud](https://wiki.egi.eu/wiki/Fedcloud-tf:Testbed#Endpoints) IaaS resources
 
