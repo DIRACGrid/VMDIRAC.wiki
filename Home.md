@@ -50,10 +50,14 @@ they both need to be installed prior attempting VMDIRAC installation.
 [OpenNebula install](http://opennebula.org/documentation:archives:rel2.2:notes)
 
 SL6 platform notes:
-There are no package, from sources:
+There is no package, 
+Install all the [opennebula 3.4.0 rpm of Centos 6.0](http://downloads.opennebula.org/packages/opennebula-3.4.0/CentOS-6.0/) in SL6 with:
+sudo yum localinstall --nogpgcheck CentOS-6.0-opennebula-3.4.0-1.x86_64.rpm
+
+Alternativelly, install only the client from sources:
 
 See [OpenNebula install](http://opennebula.org/documentation:archives:rel2.2:notes)
-opennebula-3.4.0.tar.gz
+[opennebula-3.4.0.tar.gz](http://downloads.opennebula.org/packages/opennebula-3.4.0/opennebula-3.4.0.tar.gz)
 
 currently we are maintaining opennebula end-points > 3.4.0
 
@@ -61,7 +65,6 @@ Installing only the client on the VMDIRAC server:
 ```
 ./install.sh -c
 ```
-
 ##### rOCCI 1.1 (OpenNebula) installation
 
 NEW feautre in v0r8 including X509 authentication and generic ssh contextualization
