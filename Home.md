@@ -52,7 +52,9 @@ they both need to be installed prior attempting VMDIRAC installation.
 SL6 platform notes:
 There is no package, 
 Install all the [opennebula 3.4.0 rpm of Centos 6.0](http://downloads.opennebula.org/packages/opennebula-3.4.0/CentOS-6.0/) in SL6 with:
+```
 sudo yum localinstall --nogpgcheck CentOS-6.0-opennebula-3.4.0-1.x86_64.rpm
+```
 
 Alternativelly, install only the client from sources:
 
