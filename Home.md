@@ -58,7 +58,7 @@ sudo yum localinstall --nogpgcheck CentOS-6.0-opennebula-3.4.0-1.x86_64.rpm
 
 Alternativelly, install only the client from sources:
 
-See [OpenNebula install](http://opennebula.org/documentation:archives:rel2.2:notes)
+See [OpenNebula install](http://opennebula.org/documentation:archives:rel2.2:notes) for 
 [opennebula-3.4.0.tar.gz](http://downloads.opennebula.org/packages/opennebula-3.4.0/opennebula-3.4.0.tar.gz)
 
 currently we are maintaining opennebula end-points > 3.4.0
