@@ -11,7 +11,7 @@ go to [IaaS providers FAQs](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#im-la
 In this way we can customize this image with the application software and ask for an execution of those machines on a OpenStack based IaaS. 
 The interesting case could be using several virtual machines on different cloud infrastructure geographically distributed. 
 Do you have any installation/configuration guide for the “DIRAC machinery (agents to be run on the VMs)” ?] (https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#wiki-we-are-interested-in-building-a-vm-that-could-be-a-dirac-agent-having-only-outbound-connectivity)
-* [... and if I only have outbounding connectivity and OpenNebula]()
+* [... and if I only have outbounding connectivity and OpenNebula, which contextualization method could I use]()
 
 
 
@@ -101,12 +101,10 @@ and
 [DIRAC client configuration script](https://github.com/vmendez/VMDIRAC/blob/master/WorkloadManagementSystem/private/bootstrap/general-DIRAC-context.sh)
 this general-DIRAC-context is not valid for you, since:
  python dirac-install -V "VMDIRAC"
-
-#### Then you can use prolog and epilog and additional used files in an ISO image.
-
 is goint to install a pre-configure VM for our developing machine, so the simplest for you is to clone the general-DIRAC-context.sh and modified at least
  python dirac-install -V "Your-Cloud"
 and ask us to add at global defaults central server your CS url, for auto conf of the VMs.
 
+#### I only have outbounding connectivity and OpenNebula, which contextualization method could I use
 
 
