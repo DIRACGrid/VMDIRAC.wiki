@@ -12,7 +12,8 @@ In this way we can customize this image with the application software and ask fo
 The interesting case could be using several virtual machines on different cloud infrastructure geographically distributed. 
 Do you have any installation/configuration guide for the “DIRAC machinery (agents to be run on the VMs)” ?] (https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#wiki-we-are-interested-in-building-a-vm-that-could-be-a-dirac-agent-having-only-outbound-connectivity)
 * [... and if I only have outbounding connectivity and OpenNebula, which contextualization method could I use](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#wiki-i-only-have-outbounding-connectivity-and-opennebula-which-contextualization-method-could-i-use)
-
+* [We have a DIRAC server installed, so I guess I should change the reference to the DIRAC server where the agent should connect. 
+Is there a configuration variable to change in the script? ]()
 
 
 ------------------------
@@ -119,5 +120,10 @@ is goint to install a pre-configure VM for our developing machine, so the simple
  python dirac-install -V "Your-Cloud"
 and ask us to add at global defaults central server your CS url, for auto conf of the VMs.
 
+#### We have a DIRAC server installed, so I guess I should change the reference to the DIRAC server where the agent should connect. 
+Is there a configuration variable to change in the script?
+
+Actually, you can do on your own but it is not only the CS, it is about more conf options that you can put in a file in some of your web servers, and the we point to such generic .cfg to be apply in every configuration, something like this [example](http://dirac.ub.edu:8080/DIRAC/config/vmdirac.cfg)
+Just tell us when ready, then we could add to the central globals defaults to use your generic .cfg in all your VMs, I think is the simplest option to you.
  
 
