@@ -13,7 +13,7 @@ The interesting case could be using several virtual machines on different cloud 
 Do you have any installation/configuration guide for the “DIRAC machinery (agents to be run on the VMs)” ?] (https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#wiki-we-are-interested-in-building-a-vm-that-could-be-a-dirac-agent-having-only-outbound-connectivity)
 * [... and if I only have outbounding connectivity and OpenNebula, which contextualization method could I use](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#wiki-i-only-have-outbounding-connectivity-and-opennebula-which-contextualization-method-could-i-use)
 * [We have a DIRAC server installed, so I guess I should change the reference to the DIRAC server where the VM agents should connect. 
-Is there a configuration variable to change in the script? ]()
+Is there a configuration variable to change in the script? ](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#wiki-we-have-a-dirac-server-installed-so-i-guess-i-should-change-the-reference-to-the-dirac-server-where-the-vm-agents-should-connect)
 
 
 ------------------------
