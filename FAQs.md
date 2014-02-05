@@ -11,7 +11,7 @@ go to [IaaS providers FAQs](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#im-la
 In this way we can customize this image with the application software and ask for an execution of those machines on a OpenStack based IaaS. 
 The interesting case could be using several virtual machines on different cloud infrastructure geographically distributed. 
 Do you have any installation/configuration guide for the “DIRAC machinery (agents to be run on the VMs)” ?] (https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#wiki-we-are-interested-in-building-a-vm-that-could-be-a-dirac-agent-having-only-outbound-connectivity)
-* [... and if I only have outbounding connectivity and OpenNebula, which contextualization method could I use]()
+* [... and if I only have outbounding connectivity and OpenNebula, which contextualization method could I use](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#wiki-i-only-have-outbounding-connectivity-and-opennebula-which-contextualization-method-could-i-use)
 
 
 
@@ -107,4 +107,17 @@ and ask us to add at global defaults central server your CS url, for auto conf o
 
 #### I only have outbounding connectivity and OpenNebula, which contextualization method could I use
 
+R: Then use prolog/epilog scheme:
+[prolog example](http://dirac.ub.edu:8080/DIRAC/config/prolog-example.bash)
+[epilog example](http://dirac.ub.edu:8080/DIRAC/config/epilog-example.bash)
+But these are just templates, for latest updates take the corresponding functinalities from latest ssh context scprits [Orchestator configuration scprit](https://github.com/vmendez/VMDIRAC/blob/master/WorkloadManagementSystem/private/bootstrap/contextualize-script.bash)
+and
+[DIRAC client configuration script](https://github.com/vmendez/VMDIRAC/blob/master/WorkloadManagementSystem/private/bootstrap/general-DIRAC-context.sh)
+and again, this general-DIRAC-context is not valid for you, since:
+ python dirac-install -V "VMDIRAC"
+is goint to install a pre-configure VM for our developing machine, so the simplest for you is to clone the general-DIRAC-context.sh and modified at least
+ python dirac-install -V "Your-Cloud"
+and ask us to add at global defaults central server your CS url, for auto conf of the VMs.
+
+ 
 
