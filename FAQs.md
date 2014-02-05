@@ -7,6 +7,12 @@ go to [Users FAQs](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#users-faqs)
 
 go to [IaaS providers FAQs](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#im-lately-working-on-connecting-our-grid-and-cloud-into-dirac-portal-the-first-thing-we-have-to-figure-out-is-that-how-much-dirac-system-associates-with-grid-bdii-service-)
 * [I'm lately working on connecting our grid and cloud into DIRAC portal. The first thing we have to figure out is that, how much DIRAC system associates with grid BDII service ?](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#im-lately-working-on-connecting-our-grid-and-cloud-into-dirac-portal-the-first-thing-we-have-to-figure-out-is-that-how-much-dirac-system-associates-with-grid-bdii-service-)
+* [we are interested in building a VM that could be a dirac agent (having only outbound connectivity). 
+In this way we can customize this image with the application software and ask for an execution of those machines on a OpenStack based IaaS. 
+The interesting case could be using several virtual machines on different cloud infrastructure geographically distributed. 
+Do you have any installation/configuration guide for the “DIRAC machinery (agents to be run on the VMs)” ?] 
+
+
 
 ------------------------
 Users FAQs
@@ -80,4 +86,24 @@ IaaS providers FAQs
 There is only a very "light" link between DIRAC configuration and the BDII. All DIRAC components take the necessary information for their execution from the DIRAC Configuration. There exists a tool, "Configuration/CE3CSAgent", that can be used to automate information update about the configured Grid CEs from the BDII, the tool can be configured to inform about new CE's supporting your VO, but the DIRAC admin has to take an action to assign this CE to an existing Site or to create a new Site (whatever is more appropriated on each particular case).
 
 There are some efforts to have some cloud BDII, but we are not relying on that at the moment. In order to make VMDIRAC (the DIRAC extension working with clouds) aware of the available endpoint, the access mechanism, or the images that are supported on each case, a configuration section in the /Resources folder is used and has to be populated by the Admin.
+
+#### we are interested in building a VM that could be a dirac agent (having only outbound connectivity). 
+In this way we can customize this image with the application software and ask for an execution of those machines on a OpenStack based IaaS. 
+The interesting case could be using several virtual machines on different cloud infrastructure geographically distributed. 
+Do you have any installation/configuration guide for the “DIRAC machinery (agents to be run on the VMs)” ? 
+
+ then you can go for ami library config with userdata.
+http://bazaar.launchpad.net/~cloud-init-dev/cloud-init/trunk/view/head:/doc/userdata.txt
+There is a way to porvide in userdata a script to be run in the VMs, there is an additional constrain with OpenStack about userdata size, so some times we had to just download an external scprit and run.
+An easy option is you just use an user data wich donwload something like:
+https://github.com/vmendez/VMDIRAC/blob/master/WorkloadManagementSystem/private/bootstrap/cvmfs-LHCb-context.sh
+and
+https://github.com/vmendez/VMDIRAC/blob/master/WorkloadManagementSystem/private/bootstrap/general-DIRAC-context.sh
+this general-DIRAC-context is not valid for you, since:
+ python dirac-install -V "VMDIRAC"
+is goint to install and prepare configuration for our developing machine, so the simplest for you is to clone the general-DIRAC-context.sh and modified at least
+ python dirac-install -V "Your-Cloud"
+and ask us to add at global defaults central server your CS url, for auto conf of the VMs.
+
+
 
