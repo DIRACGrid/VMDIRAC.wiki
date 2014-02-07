@@ -8,7 +8,7 @@ go to [Users FAQs](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#users-faqs)
 go to [IaaS providers FAQs](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#im-lately-working-on-connecting-our-grid-and-cloud-into-dirac-portal-the-first-thing-we-have-to-figure-out-is-that-how-much-dirac-system-associates-with-grid-bdii-service-)
 * [I'm lately working on connecting our grid and cloud into DIRAC portal. The first thing we have to figure out is that, how much DIRAC system associates with grid BDII service ?](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#im-lately-working-on-connecting-our-grid-and-cloud-into-dirac-portal-the-first-thing-we-have-to-figure-out-is-that-how-much-dirac-system-associates-with-grid-bdii-service-)
 * [we are interested in building a VM that could be a dirac agent (having only outbound connectivity). 
-In this way we can customize this image with the application software and ask for an execution of those machines on a OpenStack based IaaS. 
+In this way we can customize this image with the application software and ask for an execution of those machines on a OpenStack/Amazon based IaaS. 
 The interesting case could be using several virtual machines on different cloud infrastructure geographically distributed. 
 Do you have any installation/configuration guide for the “DIRAC machinery (agents to be run on the VMs)” ?] (https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#wiki-we-are-interested-in-building-a-vm-that-could-be-a-dirac-agent-having-only-outbound-connectivity)
 * [... and if I only have outbounding connectivity and OpenNebula, which contextualization method could I use](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#wiki-i-only-have-outbounding-connectivity-and-opennebula-which-contextualization-method-could-i-use)
@@ -90,11 +90,11 @@ There is only a very "light" link between DIRAC configuration and the BDII. All 
 There are some efforts to have some cloud BDII, but we are not relying on that at the moment. In order to make VMDIRAC (the DIRAC extension working with clouds) aware of the available endpoint, the access mechanism, or the images that are supported on each case, a configuration section in the /Resources folder is used and has to be populated by the Admin.
 
 #### we are interested in building a VM that could be a dirac agent (having only outbound connectivity). 
-In this way we can customize this image with the application software and ask for an execution of those machines on a OpenStack based IaaS. 
+In this way we can customize this image with the application software and ask for an execution of those machines on a OpenStack/Amazon based IaaS. 
 The interesting case could be using several virtual machines on different cloud infrastructure geographically distributed. 
 Do you have any installation/configuration guide for the “DIRAC machinery (agents to be run on the VMs)” ? 
 
-R: **This is not only for OpenStack, it is the same for Amazon EC2**. Then you can go for ami library [config with userdata](http://bazaar.launchpad.net/~cloud-init-dev/cloud-init/trunk/view/head:/doc/userdata.txt).
+R: Then you can go for ami library [config with userdata](http://bazaar.launchpad.net/~cloud-init-dev/cloud-init/trunk/view/head:/doc/userdata.txt).
 There is a way to porvide in userdata a script to be run in the VMs, there is an additional constrain with OpenStack about userdata size, so some times we had to just download an external scprit and run.
 An easy option is you just use an user data wich donwload something like:
 [Orchestator configuration scprit](https://github.com/vmendez/VMDIRAC/blob/master/WorkloadManagementSystem/private/bootstrap/contextualize-script.bash)
@@ -105,6 +105,7 @@ this general-DIRAC-context is not valid for you, since:
 is goint to install a pre-configure VM for our developing machine, so the simplest for you is to clone the general-DIRAC-context.sh and modified at least
  python dirac-install -V "Your-Cloud"
 and ask us to add at global defaults central server your CS url, for auto conf of the VMs.
+**This is not only for OpenStack, it is the same for Amazon EC2**, have a look to [Amazon how to launch instances with userdata](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/user-data.html) and other [Amazon related docu](http://docs.aws.amazon.com/search/doc-search.html?searchPath=documentation-guide&searchQuery=user+data&x=0&y=0&this_doc_product=Amazon+Elastic+Compute+Cloud&this_doc_guide=User+Guide&doc_locale=en_us#facet_doc_product=Amazon%20Elastic%20Compute%20Cloud&facet_doc_guide=User%20Guide)
 
 #### I only have outbounding connectivity and OpenNebula, which contextualization method could I use
 
