@@ -4,7 +4,7 @@ go to [Users FAQs](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#users-faqs)
 * [How can I submitte large scale runs ?](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#how-can-i-submitte-large-scale-runs-)
 * [I am a single user and I have strong oportunistic vocation, I would like to use cloud resources of others... is anybody out there ?](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#i-am-a-single-user-and-i-have-strong-oportunistic-vocation-i-would-like-to-use-cloud-resources-of-others-is-anybody-out-there-)
 * [I am a user registered at VO fedcloud.egi.eu, could you give me a recipe for the impatients, please ?](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#i-am-a-user-registered-at-vo-fedcloudegieu-could-you-give-me-a-recipe-for-the-impatients-please--i-have-no-time-to-read-tutorials-or-docu-and-i-am-a-pro-master-of-the-empirical-self-learning-)
-* [does the VM need to have a server certificate to interact with the DIRAC server or the list of the supported Certification Authorities (/etc/grid-security/certificates) ?](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#wiki-does-the-vm-need-to-have-a-server-certificate-to-interact-with-the-dirac-server-or-the-list-of-the-supported-certification-authorities-etcgrid-securitycertificates)
+
 
 go to [IaaS/DIRAC providers FAQs](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#im-lately-working-on-connecting-our-grid-and-cloud-into-dirac-portal-the-first-thing-we-have-to-figure-out-is-that-how-much-dirac-system-associates-with-grid-bdii-service-)
 * [I'm lately working on connecting our grid and cloud into DIRAC portal. The first thing we have to figure out is that, how much DIRAC system associates with grid BDII service ?](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#im-lately-working-on-connecting-our-grid-and-cloud-into-dirac-portal-the-first-thing-we-have-to-figure-out-is-that-how-much-dirac-system-associates-with-grid-bdii-service-)
@@ -15,7 +15,7 @@ Do you have any installation/configuration guide for the “DIRAC machinery (age
 * [... and if I only have outbounding connectivity and OpenNebula, which contextualization method could I use](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#wiki-i-only-have-outbounding-connectivity-and-opennebula-which-contextualization-method-could-i-use)
 * [We have a DIRAC server installed, so I guess I should change the reference to the DIRAC server where the VM agents should connect. 
 Is there a configuration variable to change in the script? ](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#wiki-we-have-a-dirac-server-installed-so-i-guess-i-should-change-the-reference-to-the-dirac-server-where-the-vm-agents-should-connect)
-
+* [does the VM need to have a server certificate to interact with the DIRAC server or the list of the supported Certification Authorities (/etc/grid-security/certificates) ?](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#wiki-does-the-vm-need-to-have-a-server-certificate-to-interact-with-the-dirac-server-or-the-list-of-the-supported-certification-authorities-etcgrid-securitycertificates)
 
 ------------------------
 Users FAQs
