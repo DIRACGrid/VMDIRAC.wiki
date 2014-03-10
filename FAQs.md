@@ -4,6 +4,7 @@ go to [Users FAQs](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#users-faqs)
 * [How can I submitte large scale runs ?](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#how-can-i-submitte-large-scale-runs-)
 * [I am a single user and I have strong oportunistic vocation, I would like to use cloud resources of others... is anybody out there ?](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#i-am-a-single-user-and-i-have-strong-oportunistic-vocation-i-would-like-to-use-cloud-resources-of-others-is-anybody-out-there-)
 * [I am a user registered at VO fedcloud.egi.eu, could you give me a recipe for the impatients, please ?](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#i-am-a-user-registered-at-vo-fedcloudegieu-could-you-give-me-a-recipe-for-the-impatients-please--i-have-no-time-to-read-tutorials-or-docu-and-i-am-a-pro-master-of-the-empirical-self-learning-)
+* [does the VM need to have a server certificate to interact with the DIRAC server or the list of the supported Certification Authorities (/etc/grid-security/certificates) ?](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#wiki-does-the-vm-need-to-have-a-server-certificate-to-interact-with-the-dirac-server-or-the-list-of-the-supported-certification-authorities-etcgrid-securitycertificates)
 
 go to [IaaS/DIRAC providers FAQs](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#im-lately-working-on-connecting-our-grid-and-cloud-into-dirac-portal-the-first-thing-we-have-to-figure-out-is-that-how-much-dirac-system-associates-with-grid-bdii-service-)
 * [I'm lately working on connecting our grid and cloud into DIRAC portal. The first thing we have to figure out is that, how much DIRAC system associates with grid BDII service ?](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs#im-lately-working-on-connecting-our-grid-and-cloud-into-dirac-portal-the-first-thing-we-have-to-figure-out-is-that-how-much-dirac-system-associates-with-grid-bdii-service-)
@@ -31,16 +32,16 @@ If this is test is successfull, we can automatize the software stack contextuali
 Here it is a **possible recipe to prepare an _ad-hoc_ image** with your software stack.
 
 1. Install VirtualBox in your computer.
-1. Download your favorite Linux install image
-2. Run VirtualBox
-3. "new" VM: Name something like "Linux-_mysw_-vm", OS: Linux, Version (Your like, f.e. Ubuntu), mem (depending on your _mysw_ memory footprint), new virtual disk (check .hdd format), virtual disk size as needed to run your _mysw_ and temporaly store outputs in the VM
-4. Start your Linux-_mysw_-vm, the first start you are requested to select the .iso with your favorite linux install, to be installed in the VM
-5. Follow your favorite linux installation instructions, (lan, key, install full virtual disk, login, password...)
-6. Finish installation in the VM and restart VM 
-7. Login the VM with your user/pass (better using the session xterm at bottom right of ubuntu login, so you directly go to a terminal)
-8. Install dependencies of your _mysw_ and test everything works as expected
-9. Delete output files of the test and rename xdm deamon (for example /etc/init.d/kdm or gnome...) to avoid Desktop Manager to be running (which in Cloud Computing has no sense and it is highly memory consumer)
-10. Your _ad-hoc_ image is ready to be upload to the cloud manager, you will find it in ~/VirtualBox VMs/Linux-_mysw_-vm/Linux-_mysw_-vm.hdd image. 
+2. Download your favorite Linux install image
+3. Run VirtualBox
+4. "new" VM: Name something like "Linux-_mysw_-vm", OS: Linux, Version (Your like, f.e. Ubuntu), mem (depending on your _mysw_ memory footprint), new virtual disk (check .hdd format), virtual disk size as needed to run your _mysw_ and temporaly store outputs in the VM
+5. Start your Linux-_mysw_-vm, the first start you are requested to select the .iso with your favorite linux install, to be installed in the VM
+6. Follow your favorite linux installation instructions, (lan, key, install full virtual disk, login, password...)
+7. Finish installation in the VM and restart VM 
+8. Login the VM with your user/pass (better using the session xterm at bottom right of ubuntu login, so you directly go to a terminal)
+9. Install dependencies of your _mysw_ and test everything works as expected
+10. Delete output files of the test and rename xdm deamon (for example /etc/init.d/kdm or gnome...) to avoid Desktop Manager to be running (which in Cloud Computing has no sense and it is highly memory consumer)
+11. Your _ad-hoc_ image is ready to be upload to the cloud manager, you will find it in ~/VirtualBox VMs/Linux-_mysw_-vm/Linux-_mysw_-vm.hdd image. 
  
 This image will have a pubkey injection to allows ssh cloud contextualization.
 
@@ -133,6 +134,7 @@ In order to seucure connect VMs with DIRAC server, you need a host certificate, 
 Then you need to set appropiate properties to the VM host in the Configuration:
 Registry/Hosts/
 
+```
  vmdirac
  {
    DN = < your DN >
@@ -140,5 +142,6 @@ Registry/Hosts/
    Properties += LimitedDelegation
    Properties += VmRpcOperation
  }
+```
 
 The issuer of such certificate (the CA) should be at the server side in /opt/dirac/etc/grid-security/certificates
