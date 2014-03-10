@@ -127,4 +127,18 @@ Is there a configuration variable to change in the script?
 R: Actually, you can do on your own but it is not only the CS, it is about more conf options that you can put in a file in some of your web servers, and the we point to such generic .cfg to be apply in every configuration, something like this [example](http://dirac.ub.edu:8080/DIRAC/config/vmdirac.cfg)
 Just tell us when ready, then we could add to the central globals defaults to use your generic .cfg in all your VMs, I think is the simplest option to you.
  
+#### does the VM need to have a server certificate to interact with the DIRAC server or the list of the supported Certification Authorities (/etc/grid-security/certificates)?
 
+In order to seucure connect VMs with DIRAC server, you need a host certificate, a single one for all your VMs can be ok, default path in VM is /opt/dirac/etc/grid-security.
+Then you need to set appropiate properties to the VM host in the Configuration:
+Registry/Hosts/
+
+ vmdirac
+ {
+   DN = < your DN >
+   Properties = GenericPilot
+   Properties += LimitedDelegation
+   Properties += VmRpcOperation
+ }
+
+The issuer of such certificate (the CA) should be at the server side in /opt/dirac/etc/grid-security/certificates
