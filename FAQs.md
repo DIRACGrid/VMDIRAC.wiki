@@ -67,7 +67,7 @@ Yes... you could have a chance, ask your NGI or [how to get access to EGI Fedclo
 
 Here it is, but believes that _good work takes time_
 
-You can use the [DIRAC portal for Ibergrid](https://dirac.ub.edu:8443/DIRAC), which it is prepared to accept fecloud.egi.eu using [EGI Fedcloud](https://wiki.egi.eu/wiki/Fedcloud-tf:Testbed#Endpoints) IaaS resources
+You can use the [DIRAC 4 EGI portal](https://dirac.egi.eu/DIRAC), which it is prepared to accept fecloud.egi.eu using [EGI Fedcloud](https://wiki.egi.eu/wiki/Fedcloud-tf:Testbed#Endpoints) IaaS resources
 
 1. Delegation of user proxy to the portal in order for it to act on your behalf                
 1.1. Using DIRAC portal: Click in certificate login (bottom right). Menu Tools / Proxy Upload          
