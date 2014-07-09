@@ -215,6 +215,7 @@ Available templates and scripts are designed to work with regular golden images 
 **Inconvenient**: Such 200Mb downlaoded take about 20-30 min to download in a standar cloud manager, which is incompatible with elastic cloud.
 
 **Possible tested solution**: To install in each hypervisor a squid proxy and iptables redirections in order to increase booting time after the first image files download. To connect these local squids with the site squid.
+
 **Conclusion**: While this problem is not resolved at your IaaS provider, then, CernVM3 is not recommended
 
 ##### Additionally, VMDIRAC supports generic ssh contextualization (for those images which can not install cloudinit), old contextualization methods (prolog/epilog, raw amiconfig) and ad-hoc images for testing and out-of-the-box VM creation, see [other VM contextualization](https://github.com/DIRACGrid/VMDIRAC/wiki/othercontext)
