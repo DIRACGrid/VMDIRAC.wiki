@@ -209,8 +209,8 @@ Every user should copy the most convenient scripts and create their onws DO NOT 
 Available templates and scripts are designed to work with regular golden images including cloudinit utilities (tested in SL 6, Centos 6 and Ubuntu 14)
 
 **CernVM 3**: CernVM 3 has a major impediment for elastic clouds: it has a two phases booting sequences:
-1. a Minimal image boot loader is preparing the root filesystem with cernvmfs.
-2. the root filesystem is booted, cernvmfs is downloading only the necessary files to such booting (about 200Mb) the rest of the files would be uploaded only when required by user.
+ 1. a Minimal image boot loader is preparing the root filesystem with cernvmfs.
+ 2. the root filesystem is booted, cernvmfs is downloading only the necessary files to such booting (about 200Mb) the rest of the files would be uploaded only when required by user.
 
 **Inconvenient**: Such 200Mb downlaoded take about 20-30 min to download in a standar cloud manager, which is incompatible with elastic cloud.
 
