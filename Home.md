@@ -115,7 +115,8 @@ pip install apache-libcloud
 
 ##### OpenStack with X509 VOMS auth
 
-NEW feautre v0r9 (development), currently need trunk libcloud, if you have a previous libcloud folder move it to libcloud.bak and install from trunk:
+NEW feautre v0r9 (testing), currently need non supported folder of libcloud, (not supported by apache libcloud, it was working in previous versions but it is not maintained since  apache-libcloud-0.10.1 )
+if you have a previous libcloud folder move it to libcloud.bak and install from trunk:
 
 ###### Nova 1.1 (OpenStack) libcloud with X509:
 ```
@@ -192,8 +193,30 @@ A cloud manager has at least one end-point in some API (f.e. OCCI, EC2 or native
 
 #### Images setup to run DIRAC Virtual Machines
 
-##### Old contextualization methods (prolog/epilog, raw amiconfig) and ad-hoc images for testing and out-of-the-box VM creation, see [other VM contextualization](https://github.com/DIRACGrid/VMDIRAC/wiki/othercontext)
+**NEW ! **
+VMDIRAC v1r1 provides an enterprise contextualization method, based in a golden image with cloudinit installed, and some automatic scripts for each cloud endpoint and DIRAC image to run a VM. 
+Currently (July 2014), Supported cloudmangers for cloudinit with DIRAC should be at least:
+OpenNebula 4.6.1 (client installation in VMDIRAC server: rocci client 4.2.5)
+Openstack Grizzly (client installation in VMDIRAC server: apache-libcloud-0.14.0-beta3)
 
+VMDIRAC is using a script builder, which creates on-the-fly a minimal cloudinit script taking CS parameters (RunningPods/Requitements, Images/clouinit, CloudEndpoints) and a common [static sript template](https://github.com/DIRACGrid/VMDIRAC/blob/integration/WorkloadManagementSystem/private/bootstrap/cloudinit-static-template.bash) passing the common parameters, and downloading and launching (orchestating) the contextualization scripts for specific communities needs, see for example [EGI Fedcloud scprit](https://github.com/DIRACGrid/VMDIRAC/blob/integration/WorkloadManagementSystem/private/bootstrap/EGI-Fedcloud-general-DIRAC.context.sh).
+
+**Note about available contextualization templates and scripts** at WorkloadManagement/private/bootstrap:
+Every user should copy the most convenient scripts and create their onws DO NOT MODIFIED THE AVAILABLES, PR updateing those scritps would not be accepted
+
+**Note about golden images**
+Available templates and scripts are designed to work with regular golden images including cloudinit utilities (tested in SL 6, Centos 6 and Ubuntu 14)
+
+**CernVM 3**: CernVM 3 has a major impediment for elastic clouds: it has a two phases booting sequences:
+1. a Minimal image boot loader is preparing the root filesystem with cernvmfs.
+2. the root filesystem is booted, cernvmfs is downloading only the necessary files to such booting (about 200Mb) the rest of the files would be uploaded only when required by user.
+
+**Inconvenient**: Such 200Mb downlaoded take about 20-30 min to download in a standar cloud manager, which is incompatible with elastic cloud.
+
+**Possible tested solution**: To install in each hypervisor a squid proxy and iptables redirections in order to increase booting time after the first image files download. To connect these local squids with the site squid.
+**Conclusion**: While this problem is not resolved at your IaaS provider, then, CernVM3 is not recommended
+
+##### Additionally, VMDIRAC supports generic ssh contextualization (for those images which can not install cloudinit), old contextualization methods (prolog/epilog, raw amiconfig) and ad-hoc images for testing and out-of-the-box VM creation, see [other VM contextualization](https://github.com/DIRACGrid/VMDIRAC/wiki/othercontext)
 
 #### VM horizontal auto-scaling setup
 VMDIRAC can be configured with different policies for the creation and stoppage of the VMs. 
@@ -234,6 +257,17 @@ VMDIRAC Release information:
 ------------------------------
  
 ```  
+[v0r1]
+STABLE: After some testing this PR is collecting different BUGFIXes from v1r0pre
+NEW: and a big NEW feature cloudinit
+cloudinit is a common contextualization method for different cloudmanagers and most of Images it is recomended in terms of image management and federated cloud compexity, with cloudinti VMDIRAC is able to implement a complete automate common contextualization for different cloud mangers
+Supported cloudmangers for cloudinit with DIRAC should be at least:
+OpenNebula 4.6.1 (client installation in VMDIRAC server: rocci client 4.2.5)
+Openstack Grizzly (client installation in VMDIRAC server: apache-libcloud-0.14.0-beta3)
+
+[v0r9]
+TESTING: VOMS support for OpenStack (with non official apache-libcloud)
+
 [v0r8]
 NEW: rOCCI 1.1 DIRAC driver.
      rOCCI authentication by X509 proxies with third-party VOMS (rOCCI do the matching work in a transparent manner)
