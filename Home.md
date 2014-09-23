@@ -259,6 +259,10 @@ VMDIRAC Release information:
 ------------------------------
  
 ```  
+[v1r2] VMDIRACWebApp with the new DIRAC Web technology 
+
+[v1r1] Stable with cloudinti as pefered contextualization method, tested for openNebula and OpenStack
+
 [v0r1]
 STABLE: After some testing this PR is collecting different BUGFIXes from v1r0pre
 NEW: and a big NEW feature cloudinit
