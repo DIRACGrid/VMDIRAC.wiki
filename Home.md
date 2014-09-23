@@ -38,6 +38,8 @@ Notes that will lead you through the installation steps of VMDIRAC.
 VMDIRAC is based upon the two following packages:
 * [DIRAC](https://github.com/DIRACGrid/DIRAC)
 * [DIRACWeb](https://github.com/DIRACGrid/DIRACWeb)
+* v1r2 new VMDIRAC web technology from [WebAppDIRAC](https://github.com/DIRACGrid/WebAppDIRAC)
+
 
 they both need to be installed prior attempting VMDIRAC installation.
 
