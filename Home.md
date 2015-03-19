@@ -45,6 +45,12 @@ they both need to be installed prior attempting VMDIRAC installation.
 
 ### Externals
 
+#### Amazon EC2
+
+##### Amazon EC2 boto API installation
+
+sudo yum install python-boto
+
 #### OpenNebula
 
 ##### OCCI 0.8 (OpenNebula) client installation
@@ -200,7 +206,8 @@ A cloud manager has at least one end-point in some API (f.e. OCCI, EC2 or native
 VMDIRAC v1r1 provides an enterprise contextualization method, based in a golden image with cloudinit installed, and some automatic scripts for each cloud endpoint and DIRAC image to run a VM. 
 Currently (July 2014), supported cloudmangers for cloudinit with DIRAC should be at least:
 * OpenNebula 4.6.1 (client installation in VMDIRAC server: rocci client 4.2.5)
-* Openstack Grizzly (client installation in VMDIRAC server: apache-libcloud-0.14.0-beta3)
+* Openstack Grizzly (API installation in VMDIRAC server: apache-libcloud-0.14.0-beta3)
+* Amazon EC2 (API boto) NEW in v1r3 
 
 VMDIRAC is using a script builder, which creates, on-the-fly, a minimal cloudinit script taking CS parameters (RunningPods/Requitements, Images/clouinit, CloudEndpoints) and a common [static script template](https://github.com/DIRACGrid/VMDIRAC/blob/integration/WorkloadManagementSystem/private/bootstrap/cloudinit-static-template.bash) parsing the common parameters, downloading and launching the contextualization scripts for specific communities needs, see for example [EGI Fedcloud scprit](https://github.com/DIRACGrid/VMDIRAC/blob/integration/WorkloadManagementSystem/private/bootstrap/EGI-Fedcloud-general-DIRAC.context.sh). In this way, most of the contextualization updates remain in whatever URL, without the need of modifiying the contextualization logic at VMDIRAC level. Another assets for adminsitrators is that a single context script can be used for all the cloud managers, golden images, and endpoints, while DIRAC automates the specifics from CS.
 
