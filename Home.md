@@ -204,7 +204,7 @@ A cloud manager has at least one end-point in some API (f.e. OCCI, EC2 or native
 **NEW VMDIRAC v1r1**
 
 VMDIRAC v1r1 provides an enterprise contextualization method, based in a golden image with cloudinit installed, and some automatic scripts for each cloud endpoint and DIRAC image to run a VM. 
-Currently (July 2014), supported cloudmangers for cloudinit with DIRAC should be at least:
+Supported cloudmangers for cloudinit with DIRAC:
 * OpenNebula 4.6.1 (client installation in VMDIRAC server: rocci client 4.2.5)
 * Openstack Grizzly (API installation in VMDIRAC server: apache-libcloud-0.14.0-beta3)
 * Amazon EC2 (API boto) NEW in v1r3 
