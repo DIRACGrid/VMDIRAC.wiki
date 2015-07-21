@@ -31,19 +31,14 @@ If this is test is successfull, we can automatize the software stack contextuali
 
 Here it is a **possible recipe to prepare an _ad-hoc_ image** with your software stack.
 
-1. Install VirtualBox in your computer.
-2. Download your favorite Linux install image
-3. Run VirtualBox
-4. "new" VM: Name something like "Linux-_mysw_-vm", OS: Linux, Version (Your like, f.e. Ubuntu), mem (depending on your _mysw_ memory footprint), new virtual disk (check .hdd format), virtual disk size as needed to run your _mysw_ and temporaly store outputs in the VM
-5. Start your Linux-_mysw_-vm, the first start you are requested to select the .iso with your favorite linux install, to be installed in the VM
-6. Follow your favorite linux installation instructions, (lan, key, install full virtual disk, login, password...)
-7. Finish installation in the VM and restart VM 
-8. Login the VM with your user/pass (better using the session xterm at bottom right of ubuntu login, so you directly go to a terminal)
-9. Install dependencies of your _mysw_ and test everything works as expected
-10. Delete output files of the test and rename xdm deamon (for example /etc/init.d/kdm or gnome...) to avoid Desktop Manager to be running (which in Cloud Computing has no sense and it is highly memory consumer)
-11. Your _ad-hoc_ image is ready to be upload to the cloud manager, you will find it in ~/VirtualBox VMs/Linux-_mysw_-vm/Linux-_mysw_-vm.hdd image. 
- 
-This image will have a pubkey injection to allows ssh cloud contextualization.
+1. The faster way is to use [http://docs.openstack.org/image-guide/content/ch_obtaining_images.html specific images for Cloud Computing].
+2. Upload your image base in your cloud provider by URL referencing
+3. Crate a new instance, associate a public key to the instance and an public IP
+4. ssh the instance using default user of your image base (ubuntu, user...)
+5. Install and configure your software stack
+6. Create a snap shoot image
+7. This image would be referenced by DIRAC in your running pod.
+8. Ask dirac administrators to [https://indico.cern.ch/event/372717/session/2/contribution/25/attachments/741944/1017820/DIRAC-Empowering-Cloud.pdf set-up your cloud infrastructure].
 
 Then you will use DIRAC portal to send JDLs and a executable or script.sh containing parameters and whatever run you want. DIRAC will created new Linux-_mysw_-vm as needed, boot them, contextualize by ssh to be used in Cloud with DIRAC, then mathching with your DIRAC jobs.
  
