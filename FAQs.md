@@ -31,14 +31,14 @@ If this is test is successfull, we can automatize the software stack contextuali
 
 Here it is a **possible recipe to prepare an _ad-hoc_ image** with your software stack.
 
-1. The faster way is to use [http://docs.openstack.org/image-guide/content/ch_obtaining_images.html specific images for Cloud Computing].
+1. The faster way is to use [specific images for Cloud Computing](http://docs.openstack.org/image-guide/content/ch_obtaining_images.html).
 2. Upload your image base in your cloud provider by URL referencing
 3. Crate a new instance, associate a public key to the instance and an public IP
 4. ssh the instance using default user of your image base (ubuntu, user...)
 5. Install and configure your software stack
 6. Create a snap shoot image
 7. This image would be referenced by DIRAC in your running pod.
-8. Ask dirac administrators to [https://indico.cern.ch/event/372717/session/2/contribution/25/attachments/741944/1017820/DIRAC-Empowering-Cloud.pdf set-up your cloud infrastructure].
+8. Ask dirac administrators to [set-up your cloud infrastructure](https://indico.cern.ch/event/372717/session/2/contribution/25/attachments/741944/1017820/DIRAC-Empowering-Cloud.pdf).
 
 Then you will use DIRAC portal to send JDLs and a executable or script.sh containing parameters and whatever run you want. DIRAC will created new Linux-_mysw_-vm as needed, boot them, contextualize by ssh to be used in Cloud with DIRAC, then mathching with your DIRAC jobs.
  
