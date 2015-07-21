@@ -34,7 +34,7 @@ Here it is a **possible recipe to prepare an _ad-hoc_ image** with your software
 1. The faster way is to use [specific images for Cloud Computing](http://docs.openstack.org/image-guide/content/ch_obtaining_images.html).
 2. Upload your image base in your cloud provider by URL referencing
 3. Crate a new instance, associate a public key to the instance and an public IP
-4. ssh the instance using default user of your image base (ubuntu, user...)
+4. ssh the instance using default user of your image base (ubuntu, root...)
 5. Install and configure your software stack
 6. Create a snap shoot image, which will be referenced in your DIRAC running pod
 7. Ask dirac administrators to [set-up your cloud infrastructure](https://indico.cern.ch/event/372717/session/2/contribution/25/attachments/741944/1017820/DIRAC-Empowering-Cloud.pdf).
