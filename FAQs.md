@@ -36,9 +36,8 @@ Here it is a **possible recipe to prepare an _ad-hoc_ image** with your software
 3. Crate a new instance, associate a public key to the instance and an public IP
 4. ssh the instance using default user of your image base (ubuntu, user...)
 5. Install and configure your software stack
-6. Create a snap shoot image
-7. This image would be referenced by DIRAC in your running pod.
-8. Ask dirac administrators to [set-up your cloud infrastructure](https://indico.cern.ch/event/372717/session/2/contribution/25/attachments/741944/1017820/DIRAC-Empowering-Cloud.pdf).
+6. Create a snap shoot image, which will be referenced in your DIRAC running pod
+7. Ask dirac administrators to [set-up your cloud infrastructure](https://indico.cern.ch/event/372717/session/2/contribution/25/attachments/741944/1017820/DIRAC-Empowering-Cloud.pdf).
 
 Then you will use DIRAC portal to send JDLs and a executable or script.sh containing parameters and whatever run you want. DIRAC will created new Linux-_mysw_-vm as needed, boot them, contextualize by ssh to be used in Cloud with DIRAC, then mathching with your DIRAC jobs.
  
