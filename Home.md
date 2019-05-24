@@ -1,6 +1,6 @@
-===============================================================
+
 VMDIRAC is an extension of DIRAC
-===============================================================
+================================
 
 The DIRAC (Distributed Infrastructure with Remote Agent Control) project is a complete Grid, Cloud, Host and Volunteer solution for a community of users such as the LHCb Collaboration, Belle Collaboration or NGI multi-VO portals (DIRAC4EGI, FranceGrilles...). DIRAC forms a layer between a particular community and various compute resources to allow optimized, transparent and reliable usage.
 
@@ -16,11 +16,11 @@ available in computing distributed infrastructures. In particular, it helps the 
 
 You can have a look to new adopters (providers and user) questions at [VMDIRAC FAQs](https://github.com/DIRACGrid/VMDIRAC/wiki/FAQs)
 
-=====================================
+
 VMDIRAC Extension
 =====================================
 
-The up-to-date documentation for VMDIRAC is now part of the standard [DIRAC documentation](https://dirac.readthedocs.io/en/latest/AdministratorGuide/InstallingVMDIRAC/index.html?highlight=VMDirac)
+The up-to-date documentation for VMDIRAC is now part of the standard [DIRAC documentation](https://dirac.readthedocs.io/en/latest/AdministratorGuide/InstallingVMDIRAC/index.html).
 
 VMDIRAC is the DIRAC extension to integrate Federated Clouds in a transparent manner to the user.
 You can install both DIRAC core and VMDIRAC extension with:
@@ -31,7 +31,7 @@ su dirac -c'python dirac-install -V "VMDIRAC"'
 See [DIRAC server installation](http://diracgrid.org/files/docs/AdministratorGuide/InstallingDIRACService/index.html) detailed procedure.
 Onces you have configured a DIRAC Configuration Server (CS) instance, you can configure a VMDIRAC extension.
 
------------------------------------------
+
 VMDIRAC installation instructions 
 -----------------------------------------
 Notes that will lead you through the installation steps of VMDIRAC.
@@ -185,7 +185,7 @@ optional agent when using ssh contextualization method
 
 nothing to do if the extension is properly declared on dirac.cfg
 
------------------------------------------
+
 VMDIRAC setup overview
 -----------------------------------------
 
@@ -265,7 +265,7 @@ The VM stoppage is not depending on jobs running, only by external stoppage requ
 ###### vmStopPolicy = elastic
 Elastic policy stops the VM if there are no more jobs running in the last VM halting margin time, which is an option to be setup. 
 
-------------------------------
+
 VMDIRAC Release information:
 ------------------------------
  
