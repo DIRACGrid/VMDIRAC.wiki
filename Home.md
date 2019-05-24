@@ -20,6 +20,8 @@ You can have a look to new adopters (providers and user) questions at [VMDIRAC F
 VMDIRAC Extension
 =====================================
 
+The up-to-date documentation for VMDIRAC is now part of the standard [DIRAC documentation](https://dirac.readthedocs.io/en/latest/AdministratorGuide/InstallingVMDIRAC/index.html?highlight=VMDirac)
+
 VMDIRAC is the DIRAC extension to integrate Federated Clouds in a transparent manner to the user.
 You can install both DIRAC core and VMDIRAC extension with:
 ```
